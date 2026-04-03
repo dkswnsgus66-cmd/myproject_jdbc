@@ -11,8 +11,8 @@ public class JdbcHellow2 {
     public static void main(String[] args) {
         // 연결정보
         String url = "jdbc:mysql://localhost:3306/shop?serverTimezone=Asia/Seoul";
-        String user = "xxxxxx"; // 시스템 환경 변수에 유저이름을 넣어서 사용함
-        String password = "xxxxxxx"; // 시스템 환경 변수에 비밀번호를 넣어서 사용함
+        String user = System.getenv("DB_USER"); // 시스템 환경 변수에 유저이름을 넣어서 사용함
+        String password = System.getenv("DB_PASSWORD");// 시스템 환경 변수에 비밀번호를 넣어서 사용함
         // 실무에서는 비밀번호나 코드를 직접 작성 쓰지 않는다.
         // 환경변수나 설정파일 사용할수 있음 (.env , application.properties, application.ymal)
 

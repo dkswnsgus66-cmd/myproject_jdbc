@@ -12,8 +12,8 @@ public class JdbcHellow {
     public static void main(String[] args) {
         // 연결정보
         String url = "jdbc:mysql://localhost:3306/shop?serverTimezone=Asia/Seoul";
-        String user = "root";
-        String password = "root";
+        String user = "xxxxxx";
+        String password = "xxxxxxxx";
         // 실무에서는 비밀번호나 코드를 직접 작성 쓰지 않는다.
         // 환경변수나 설정파일 사용할수 있음 (.env , application.properties, application.ymal)
 
